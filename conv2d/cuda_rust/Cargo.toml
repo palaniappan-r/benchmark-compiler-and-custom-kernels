@@ -1,0 +1,12 @@
+[package]
+name = "conv2d_rust"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+
+# Keep the three CUDA crates on the same revision.
+[dependencies]
+cuda-device = { git = "https://github.com/NVIDIA/cuda-rust.git", rev = "8b91bb754a0668501a85d9b39823493d2b330d13" }
+cuda-host = { git = "https://github.com/NVIDIA/cuda-rust.git", rev = "8b91bb754a0668501a85d9b39823493d2b330d13" }
+cuda-core = { git = "https://github.com/NVIDIA/cuda-rust.git", rev = "8b91bb754a0668501a85d9b39823493d2b330d13" }
